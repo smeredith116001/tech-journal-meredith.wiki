@@ -9,4 +9,6 @@
 Run Last command centos "!!"
 vi mtutor
 x to delete line 
-u to undo 
+u to undo
+ 
+sudo vi /etc/resolv.conf 
