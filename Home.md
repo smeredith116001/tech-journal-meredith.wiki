@@ -2,6 +2,7 @@
 ## Course Journal
 * [[NET150-F19]]
 * [[SYS255-F19]]
+* [[SYS265-F19]]
 ***
 
 # Topics
